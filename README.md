@@ -166,4 +166,3 @@ npm run build:mobile
 - Real-time notifications
 - Multilingual web interface (English, Hindi, Kannada)
 - Shared types/constants for cross-app consistency
-
